@@ -1,5 +1,5 @@
 ; Craps
-; Logan Fansler
+; *************
 
 .386
 .model flat,stdcall
