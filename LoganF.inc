@@ -62,7 +62,6 @@ bet Dword 10
 bank Dword 100
 DeleteFileA PROTO, lpFileName:PTR BYTE
 len Dword ?
-ten DWORD 10
 
 .code
 ;------------------------------playing V
