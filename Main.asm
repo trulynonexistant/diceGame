@@ -1,3 +1,6 @@
+;LoganF
+;Dice game main
+
 .386
 .model flat,stdcall
 .stack 4096
