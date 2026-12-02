@@ -10,7 +10,6 @@ Include LoganF.inc
 
 .data
 
-
 .code
 main proc
 	INVOKE GetStdHandle, STD_OUTPUT_HANDLE
